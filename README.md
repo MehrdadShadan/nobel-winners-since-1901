@@ -43,12 +43,17 @@ Women win most often in Peace (18.6%) and least often in Physics (2.2%).
 
 **Iran:** three winners were born in today's Iran (Shirin Ebadi, Doris Lessing and Narges Mohammadi). All three are women.
 
-## 6. Limits
+## 6. What was tricky in this project
+- Gender and age are missing in 31 rows. These rows are organisations, for example the Red Cross, so they are not mistakes.
+- Decades have different numbers of winners. That is why I compare shares and not counts.
+- The country of birth has two names, the old one and today's. They give very different results for Poland.
+
+## 7. Limits
 - Early decades have only 38 to 56 winners, so one or two people change the percentages a lot. The 2020s are not finished.
 - Country means country of birth in today's borders, not nationality or workplace.
 - The old country names are not always consistent in the data.
 
-## 7. How to run it
+## 8. How to run it
 ```
 pip install -r requirements.txt
 jupyter notebook nobel_prize_analysis.ipynb
