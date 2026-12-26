@@ -13,7 +13,7 @@ How have Nobel Prize winners changed by gender, country and age?
 1,036 awards from 1901 to 2026, one row per award to one winner. Source: Nobel Prize API, Nobel Prize Outreach, nobelprize.org (CC0 licence). I use the CSV version from [datasets/nobel-prizes](https://github.com/datasets/nobel-prizes), downloaded in December 2026. A second table from the same source has the birth city and the old country name. This project is not connected to or endorsed by Nobel Prize Outreach.
 
 ## 3. Tools
-Python, pandas, Matplotlib, Jupyter Notebook
+Python, pandas, Matplotlib, Jupyter Notebook, Tableau ([dashboard](https://public.tableau.com/app/profile/mehrdad.shadan/viz/NobelWinnersSince1901/Dashboard1))
 
 ## 4. What I did
 - Checked types, missing values and duplicates.
